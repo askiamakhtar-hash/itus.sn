@@ -1,0 +1,28 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root{
+  --entete:125px;
+  --safe-area-inset-top:env(safe-area-inset-top,0px);
+  --ink:#07182e;
+  --ink2:#0c2748;
+  --surface:#f4f7fb;
+  --paper:#ffffff;
+  --line:#d9e2ee;
+  --muted:#52657c;
+  --primary:#0b5ed7;
+  --accent:#ff6b1a;
+  --cyan:#12b5cb;
+}
+html{scroll-behavior:smooth;scroll-padding-top:calc(var(--entete) + 12px)}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;font-family:'IBM Plex Sans',system-ui,sans-serif;background:var(--surface);color:var(--ink)}
+.font-display{font-family:'Space Grotesk','IBM Plex Sans',system-ui,sans-serif}
+::selection{background:var(--accent);color:#fff}
+input,select,textarea{outline:none}
+input:focus,select:focus,textarea:focus{border-color:var(--primary)!important;box-shadow:0 0 0 3px rgba(11,94,215,.18)}
+
+@media (min-width:1024px){:root{--entete:88px}}
+.sans-barre{scrollbar-width:none}
+.sans-barre::-webkit-scrollbar{display:none}
